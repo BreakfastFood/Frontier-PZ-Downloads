@@ -1,8 +1,8 @@
 {
-  "packVersion": "pack-v1.0.1",
+  "packVersion": "pack-v1.0.2",
   "targetGameBuild": "42.22.2",
   "steamBuildId": "26486631",
-  "url": "https://github.com/BreakfastFood/Frontier-PZ-Downloads/releases/download/pack-v1.0.1/Frontier-Player-Pack-v1.0.1.zip",
-  "sha256": "144d1c757a6d2a7f6f72bc34a5363b37e9b46763237673f00b95e0063c58aa32",
-  "sizeBytes": 437765723
+  "url": "https://github.com/BreakfastFood/Frontier-PZ-Downloads/releases/download/pack-v1.0.2/Frontier-Player-Pack-v1.0.2.zip",
+  "sha256": "e860b84ec5ad1187fc19f8a093a869da0ee68b2705fd65328a7a872dd696245d",
+  "sizeBytes": 437776278
 }
